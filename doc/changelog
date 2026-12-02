@@ -2,7 +2,7 @@
   HITCHES, a shared COST table with caused-by attribution, and panel fixes
     HITCHES is a new tab. It records the time of each rendered frame with a CPU capture in the same run. If the game stutters, a single capture names the code that ran in the slow frames.
     CPU, MEM and HITCHES now share a COST table, where a mod is charged for the time in its code and for the vanilla or engine work it called.
-    Tables keep their headers in place, MEM tunes the parallel GC live, INSTRUMENT has a filter, and time in a loadstring chunk books to the script that ran it.
+    Other things you will notice. An update check, table headers that stay in place, live parallel GC tuning in MEM, an INSTRUMENT filter, and loadstring time booked to its script.
 
   HITCHES
     - Added HITCHES, a capture of each rendered frame's time with a CPU capture in the same run.
