@@ -6,7 +6,7 @@ It has an engine layer and a mod layer.
 The engine layer is C, compiled into the demonized exe.
 `jit.profile` is LuaJIT 2.1's timer stack sampler, backported into 2.0.4 without GC64 so saves stay compatible.
 `jit.allocprof` accounts exact per-allocation bytes on the allocator seam.
-`jit.util.gcstat` reads the live GC counters (total, threshold, estimate, debt) for the GC-health strip.
+`jit.util.gcstat` reads the live GC counters (total, threshold, estimate, debt) for the GC-health strip, and its completed-collection count (`cycles`) for the collection rate there and in each report header.
 These are raw capability delivered in the engine, not in this mod.
 
 The mod layer is Lua. `JitProfiler.script` is the front-end.
