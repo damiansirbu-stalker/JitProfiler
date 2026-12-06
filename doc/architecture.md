@@ -219,6 +219,9 @@ An auto-stop duration above 0 ends a running capture from the `update_capture` h
 It carries the description, the usage and SpeedScope notes, the version and compatibility footer from `_jitprofiler_init.get_platform_functor`, and one persistent toggle, `show_imgui`.
 The panel, menu, and banner read `show_imgui` through a cached flag and draw nothing while it is off, so JitProfiler leaves the ImGui menu bar.
 
+`jitprofiler.log` is the `JitProfiler` logger, which the front end, the report writer and the gate share. The front end and the report writer build it on first use at INFO.
+It records each capture's start with its settings, each report and flamegraph path, and a failed write or a capture problem.
+
 ## Limitations
 - Inclusive counts and the flamegraph are bounded by the captured stack depth. A frame beyond the depth is not counted, so raise depth to trace deeper.
 - Engine C time is measured as one bucket, because the sampler cannot see which C routine ran.
