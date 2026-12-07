@@ -167,7 +167,7 @@ local function get_fill_size(reserve, frac)
     return FILL_SIZE
 end
 
--- Open the panel at SCREEN_FRAC of the live screen (vid_mode is the player's current resolution), centered, on appear; the user resizes freely after.
+-- Open the panel at SCREEN_FRAC of the live screen (vid_mode is the player's current resolution), centered, on appear; the player resizes freely after.
 local function set_window_size()
     local con = get_console()
     local mode = (con and con:get_string("vid_mode")) or ""

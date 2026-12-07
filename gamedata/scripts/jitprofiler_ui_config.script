@@ -97,7 +97,7 @@ local function render_readable_line()
     render_colored_text(COLOR_DIM, "readable on the page: " .. concat(names, ", ") .. extra)
 end
 
--- Save the retained captures as one masked page to the logs folder; the user commits it to the mod's pages/jitprofiler.html by hand.
+-- Save the retained captures as one masked page to the logs folder; the player commits it to the mod's pages/jitprofiler.html by hand.
 local function render_save_page()
     if not ImGui.CollapsingHeader("Save page") then return end
     if ImGui.Button("Save page##save", BTN_SIZE) then
