@@ -1036,7 +1036,7 @@ local function build_page()
     return page
 end
 
---- Save the retained captures as one masked web page to the logs folder. The player commits it to the mod's pages/jitprofiler.html by hand.
+--- Save the retained captures as one masked web page to the logs folder. Damian commits it to the mod's pages/jitprofiler.html by hand.
 --- @safety SAFE - a build or write failure returns { ok = false, reason = ... }, never raises.
 --- @return table { ok = boolean, path = string|nil, reason = string|nil } - path is the saved page, reason names why a save was refused
 function save_page()
