@@ -222,6 +222,9 @@ The panel, menu, and banner read `show_imgui` through a cached flag and draw not
 `jitprofiler.log` is the `JitProfiler` logger, which the front end, the report writer and the gate share. The front end and the report writer build it on first use at INFO.
 It records each capture's start with its settings, each report and flamegraph path, and a failed write or a capture problem.
 
+`jitprofiler_test.log` is the `JitProfiler.test` logger of `jitprofiler_test.script`, the attribution fixture. It runs 30 load cases, each in a known place, and `check_capture()` judges the last capture case by case as CAUGHT, MISSED or INCONCLUSIVE.
+`jitprofiler_test_victim.script` is the target of its cross-file override case.
+
 ## Limitations
 - Inclusive counts and the flamegraph are bounded by the captured stack depth. A frame beyond the depth is not counted, so raise depth to trace deeper.
 - Engine C time is measured as one bucket, because the sampler cannot see which C routine ran.

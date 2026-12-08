@@ -32,6 +32,9 @@
     - Added a Filter box to INSTRUMENT.
     - Fixed hint text that was hard to read, and a locked tab or a disabled Start that lit up while a capture ran.
 
+  Attribution test
+    - Added jitprofiler_test, 30 load cases in known places. check_capture() reads the last capture and marks each case caught, missed or inconclusive.
+
   Update check
     - Added an update check. The mod asks GitHub for a newer release and shows it at the foot of the MCM page and in a daily PDA message.
       Check for update on the MCM page asks right away.

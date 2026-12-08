@@ -1,0 +1,11 @@
+--- jitprofiler_test_victim: the override target for jitprofiler_test's cross-file override case. Its one
+--- function is replaced by jitprofiler_test, so the live body's definition site becomes jitprofiler_test.script
+--- while this module's name stays jitprofiler_test_victim.script. That mismatch is the signal a
+--- definition-site override scan reads, so the fixture exercises it against a real target.
+--- @novalidate(conventions.unused_export, reason:"override target, replaced and invoked by jitprofiler_test")
+
+--- The original body, defined here. jitprofiler_test replaces it and later restores it.
+--- @return number
+function get_value()
+    return 0
+end
