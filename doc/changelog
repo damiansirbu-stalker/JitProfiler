@@ -1,6 +1,6 @@
 1.0.1-snapshot
   HITCHES, a shared COST table with caused-by attribution, and panel fixes
-    The mod checks for a newer version on each launch and names it at the foot of the MCM page and in a daily PDA message.
+    The mod checks for a newer version on each launch and names it at the foot of the MCM page.
     HITCHES is a new tab. It records the time of each rendered frame with a CPU capture in the same run. If the game stutters, a single capture names the code that ran in the slow frames.
     Other things you will notice. A COST table shared by CPU, MEM and HITCHES, fixed table headers, live GC tuning in MEM, an INSTRUMENT filter, and loadstring time booked to its script.
 
@@ -36,8 +36,8 @@
     - Added jitprofiler_test, 30 load cases in known places. check_capture() reads the last capture and marks each case caught, missed or inconclusive.
 
   Update check
-    - Added an update check. The mod asks GitHub for a newer release and shows it at the foot of the MCM page and in a daily PDA message.
-      Check for update on the MCM page asks right away.
+    - Added an update check. The mod asks GitHub for a newer release and shows it at the foot of the MCM page.
+      Check for update on the MCM page asks right away, and Check for updates at launch turns the check off.
 
 1.0.0
   CPU and allocation sampling, instrumentation, callbacks, per-mod attribution, the panel

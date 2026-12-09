@@ -216,7 +216,7 @@ A console argument to `start_cpu` or `start_alloc` overrides one capture. Only t
 An auto-stop duration above 0 ends a running capture from the `update_capture` heartbeat and writes its report, so a forgotten allocation capture never holds the JIT off past the limit.
 
 `jf_mcm.script` is an about page through `xmcm.create_config`.
-It carries the description, the usage and SpeedScope notes, the version and compatibility footer from `_jitprofiler_init.get_platform_functor`, and one persistent toggle, `show_imgui`.
+It carries the description, the usage and SpeedScope notes, the version and compatibility footer from `_jitprofiler_init.get_platform_functor`, and two persistent toggles, `show_imgui` and `update_check`, which the gate reads through the manifest's `mcm` path.
 The panel, menu, and banner read `show_imgui` through a cached flag and draw nothing while it is off, so JitProfiler leaves the ImGui menu bar.
 
 `jitprofiler.log` is the `JitProfiler` logger, which the front end, the report writer and the gate share. The front end and the report writer build it on first use at INFO.
