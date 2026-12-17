@@ -3,6 +3,7 @@
 
 local type = type
 
+
 local VANILLA = {
     ["_g.script"] = true,
     ["actor_effects.script"] = true,
