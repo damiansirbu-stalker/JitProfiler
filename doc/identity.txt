@@ -1,0 +1,4 @@
+summary   Stop guessing, measure. JitProfiler is an engine-native LuaJIT sampling profiler for STALKER Anomaly: one capture covers the whole modpack and names the mod behind each hot script. CPU, memory, GC, instrumentation, and callbacks profiling; SpeedScope flamegraphs; engine-C entry points mapped for Optick. Low-overhead, save-safe.
+motto     Stop guessing, measure.  (Damian 2026-09-20)
+keywords  engine-native, sampling + instrumentation, CPU + memory + GC + JIT + callbacks, whole-modpack capture, names the mod, near-zero overhead, scientific precision  (Damian 2026-09-19)
+essence   An engine-native LuaJIT sampling profiler, 1 author from the C up. The JIT stays on and the sampler cannot be dodged.
