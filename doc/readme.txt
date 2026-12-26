@@ -111,7 +111,7 @@ GitHub sees your IP address and the names of the mods it checks. Each request ca
 Compatibility:
 Coexists with everything. A developer profiler with no gameplay of its own. It samples only while you run a capture and stays dormant otherwise.
 
-How It's Built:
+How It Is Built:
 
 The system has a C core and a Lua layer.
 
