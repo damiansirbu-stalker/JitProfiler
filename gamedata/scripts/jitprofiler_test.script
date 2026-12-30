@@ -36,7 +36,7 @@ local CHECK_KINDS = { KIND_CPU, KIND_MEM, KIND_FRAME, KIND_CALLBACKS, "scan" }
 local timer_live = false
 local timer_fires = 0
 local hook_handler
--- The panel's tab names, so a verdict names the tab Damian pressed, not the capture's internal kind.
+-- The panel's tab names, so a verdict names the tab pressed, not the capture's internal kind.
 local TAB_NAMES = { cpu = "CPU", mem = "MEM", frame = "HITCHES", callbacks = "CALLBACKS", scan = "INSTRUMENT" }
 local case_list
 local case_ranges
