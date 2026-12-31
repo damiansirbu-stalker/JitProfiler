@@ -39,6 +39,9 @@
     - Added an update check. The mod asks GitHub for a newer release and shows it at the foot of the MCM page.
       Check for update on the MCM page asks right away, and Check for updates at launch turns the check off.
 
+  MCM
+    - Fixed a changed MCM option taking effect only at the next change in the parts of the mod that react to it at once (needs xlibs 1.10.2).
+
 1.0.0
   CPU and allocation sampling, instrumentation, callbacks, per-mod attribution, the panel
     JitProfiler samples the whole modpack at near-zero cost through jit.profile and jit.allocprof, engine primitives built for it in the modded exes.
