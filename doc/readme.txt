@@ -38,7 +38,7 @@ Collaborations:
 
 [ Hero image: jitprofiler-hero.gif - the profiler runs a capture ]
 
-My work is free and open source, ships in most modpacks, and integrates with established projects.
+My work is free and open source, comes in most modpacks, and integrates with established projects.
 An organized group copies my work, defames, impersonates and review-bombs me across platforms.
 You can help with a review, a rating, a proper bug report, or a coffee on Ko-fi: https://ko-fi.com/damiansirbu
 
@@ -134,7 +134,7 @@ Built for the themrdemonized modded exes (themrdemonized/xray-monolith).
 
 Usage and License:
   Modpacks: allowed and encouraged. Keep the readme and license files.
-  Addons, patches, integrations: allowed. Credit "JitProfiler by Damian Sirbu" visibly on your mod page.
+  Addons, patches and integrations are allowed with visible credit.
   Reproducing the implementation in other software: not allowed, even with credit.
   The full license is in the LICENSE file and on GitHub.
 
